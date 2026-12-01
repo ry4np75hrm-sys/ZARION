@@ -1,5 +1,5 @@
 
-name: ZERION Bot
+name: ZERION
 
 on:
   workflow_dispatch:
